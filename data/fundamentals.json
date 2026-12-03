@@ -1625,13 +1625,13 @@
     "ni": 19037000000.0
    }
   ],
-  "trailing_pe": 23.126415,
-  "forward_pe": 10.503566,
-  "market_cap": 410255032320.0,
+  "trailing_pe": 23.975584,
+  "forward_pe": 11.009298,
+  "market_cap": 429690257408.0,
   "total_revenue": 236381995008.0,
-  "yahoo_price_to_sales": 1.7355596,
+  "yahoo_price_to_sales": 1.8177792,
   "error": null,
-  "fetched_at": "2026-11-25T15:17:38+00:00"
+  "fetched_at": "2026-12-03T04:35:38+00:00"
  },
  "PPH.JO": {
   "name": "Pepkor Holdings Ltd",
@@ -1663,13 +1663,13 @@
     "ni": 6114000000.0
    }
   ],
-  "trailing_pe": 11.509317,
-  "forward_pe": 8.830454,
-  "market_cap": 68333338624.0,
-  "total_revenue": 101731000320.0,
-  "yahoo_price_to_sales": 0.67170614,
+  "trailing_pe": 12.012579,
+  "forward_pe": 9.296711,
+  "market_cap": 70435332096.0,
+  "total_revenue": 105918996480.0,
+  "yahoo_price_to_sales": 0.66499245,
   "error": null,
-  "fetched_at": "2026-11-25T15:17:38+00:00"
+  "fetched_at": "2026-12-03T04:35:39+00:00"
  },
  "GOOG": {
   "name": "Alphabet Inc.",
@@ -1701,13 +1701,13 @@
     "ni": 59972000000.0
    }
   ],
-  "trailing_pe": 13.856136,
-  "forward_pe": 17.34578,
-  "market_cap": 3262151393280.0,
+  "trailing_pe": 15.064752,
+  "forward_pe": 18.858784,
+  "market_cap": 3546695860224.0,
   "total_revenue": 471097999360.0,
-  "yahoo_price_to_sales": 6.9245706,
+  "yahoo_price_to_sales": 7.5285735,
   "error": null,
-  "fetched_at": "2026-11-25T15:17:39+00:00"
+  "fetched_at": "2026-12-03T04:35:39+00:00"
  },
  "MSFT": {
   "name": "Microsoft Corporation",
@@ -1739,13 +1739,13 @@
     "ni": 72361000000.0
    }
   ],
-  "trailing_pe": 25.203287,
-  "forward_pe": 19.953646,
-  "market_cap": 3586071986176.0,
+  "trailing_pe": 24.871609,
+  "forward_pe": 19.669132,
+  "market_cap": 3538878726144.0,
   "total_revenue": 346444988416.0,
-  "yahoo_price_to_sales": 10.34945,
+  "yahoo_price_to_sales": 10.214836,
   "error": null,
-  "fetched_at": "2026-11-25T15:17:39+00:00"
+  "fetched_at": "2026-12-03T04:35:39+00:00"
  },
  "MSCI": {
   "name": "MSCI Inc.",
