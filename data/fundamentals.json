@@ -1602,36 +1602,36 @@
   "income": [
    {
     "period_end": "2025-12-31",
-    "rev": 226707000000.0,
+    "rev": null,
     "gp": 172031000000.0,
     "ni": 20262000000.0
    },
    {
     "period_end": "2024-12-31",
-    "rev": 188001000000.0,
+    "rev": null,
     "gp": 131323000000.0,
     "ni": -9369000000.0
    },
    {
     "period_end": "2023-12-31",
-    "rev": 221056000000.0,
+    "rev": null,
     "gp": 157738000000.0,
     "ni": 4092000000.0
    },
    {
     "period_end": "2022-12-31",
-    "rev": 207003000000.0,
+    "rev": null,
     "gp": 150806000000.0,
     "ni": 19037000000.0
    }
   ],
-  "trailing_pe": 23.975584,
-  "forward_pe": 11.009298,
-  "market_cap": 429690257408.0,
+  "trailing_pe": 24.93089,
+  "forward_pe": 11.122245,
+  "market_cap": 434084151296.0,
   "total_revenue": 236381995008.0,
-  "yahoo_price_to_sales": 1.8177792,
+  "yahoo_price_to_sales": 1.8363672,
   "error": null,
-  "fetched_at": "2026-12-03T04:35:38+00:00"
+  "fetched_at": "2026-12-10T20:34:43+00:00"
  },
  "PPH.JO": {
   "name": "Pepkor Holdings Ltd",
@@ -1640,36 +1640,36 @@
   "income": [
    {
     "period_end": "2025-09-30",
-    "rev": 95340000000.0,
+    "rev": null,
     "gp": 37952000000.0,
     "ni": 5638000000.0
    },
    {
     "period_end": "2024-09-30",
-    "rev": 85136000000.0,
+    "rev": null,
     "gp": 32609000000.0,
     "ni": 2072000000.0
    },
    {
     "period_end": "2023-09-30",
-    "rev": 78960000000.0,
+    "rev": null,
     "gp": 28734000000.0,
     "ni": -1298000000.0
    },
    {
     "period_end": "2022-09-30",
-    "rev": 81154000000.0,
+    "rev": null,
     "gp": 28683000000.0,
     "ni": 6114000000.0
    }
   ],
-  "trailing_pe": 12.012579,
-  "forward_pe": 9.296711,
-  "market_cap": 70435332096.0,
+  "trailing_pe": 11.37037,
+  "forward_pe": 8.941486,
+  "market_cap": 67927687168.0,
   "total_revenue": 105918996480.0,
-  "yahoo_price_to_sales": 0.66499245,
+  "yahoo_price_to_sales": 0.6413173,
   "error": null,
-  "fetched_at": "2026-12-03T04:35:39+00:00"
+  "fetched_at": "2026-12-10T20:34:44+00:00"
  },
  "GOOG": {
   "name": "Alphabet Inc.",
@@ -1678,36 +1678,36 @@
   "income": [
    {
     "period_end": "2025-12-31",
-    "rev": 402836000000.0,
+    "rev": null,
     "gp": 240301000000.0,
     "ni": 132170000000.0
    },
    {
     "period_end": "2024-12-31",
-    "rev": 350018000000.0,
+    "rev": null,
     "gp": 203712000000.0,
     "ni": 100118000000.0
    },
    {
     "period_end": "2023-12-31",
-    "rev": 307394000000.0,
+    "rev": null,
     "gp": 174062000000.0,
     "ni": 73795000000.0
    },
    {
     "period_end": "2022-12-31",
-    "rev": 282836000000.0,
+    "rev": null,
     "gp": 156633000000.0,
     "ni": 59972000000.0
    }
   ],
-  "trailing_pe": 15.064752,
-  "forward_pe": 18.858784,
-  "market_cap": 3546695860224.0,
+  "trailing_pe": 14.180254,
+  "forward_pe": 17.385714,
+  "market_cap": 3293132095488.0,
   "total_revenue": 471097999360.0,
-  "yahoo_price_to_sales": 7.5285735,
+  "yahoo_price_to_sales": 6.990203,
   "error": null,
-  "fetched_at": "2026-12-03T04:35:39+00:00"
+  "fetched_at": "2026-12-10T20:34:44+00:00"
  },
  "MSFT": {
   "name": "Microsoft Corporation",
@@ -1716,36 +1716,36 @@
   "income": [
    {
     "period_end": "2026-06-30",
-    "rev": 331839000000.0,
+    "rev": null,
     "gp": 225465000000.0,
     "ni": 133749000000.0
    },
    {
     "period_end": "2025-06-30",
-    "rev": 281724000000.0,
+    "rev": null,
     "gp": 193893000000.0,
     "ni": 101832000000.0
    },
    {
     "period_end": "2024-06-30",
-    "rev": 245122000000.0,
+    "rev": null,
     "gp": 171008000000.0,
     "ni": 88136000000.0
    },
    {
     "period_end": "2023-06-30",
-    "rev": 211915000000.0,
+    "rev": null,
     "gp": 146052000000.0,
     "ni": 72361000000.0
    }
   ],
-  "trailing_pe": 24.871609,
-  "forward_pe": 19.669132,
-  "market_cap": 3538878726144.0,
+  "trailing_pe": 23.071503,
+  "forward_pe": 18.245562,
+  "market_cap": 3282749095936.0,
   "total_revenue": 346444988416.0,
-  "yahoo_price_to_sales": 10.214836,
+  "yahoo_price_to_sales": 9.475528,
   "error": null,
-  "fetched_at": "2026-12-03T04:35:39+00:00"
+  "fetched_at": "2026-12-10T20:34:44+00:00"
  },
  "MSCI": {
   "name": "MSCI Inc.",
