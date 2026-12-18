@@ -1602,36 +1602,36 @@
   "income": [
    {
     "period_end": "2025-12-31",
-    "rev": null,
+    "rev": 226707000000.0,
     "gp": 172031000000.0,
     "ni": 20262000000.0
    },
    {
     "period_end": "2024-12-31",
-    "rev": null,
+    "rev": 188001000000.0,
     "gp": 131323000000.0,
     "ni": -9369000000.0
    },
    {
     "period_end": "2023-12-31",
-    "rev": null,
+    "rev": 221056000000.0,
     "gp": 157738000000.0,
     "ni": 4092000000.0
    },
    {
     "period_end": "2022-12-31",
-    "rev": null,
+    "rev": 207003000000.0,
     "gp": 150806000000.0,
     "ni": 19037000000.0
    }
   ],
-  "trailing_pe": 24.93089,
-  "forward_pe": 11.122245,
-  "market_cap": 434084151296.0,
+  "trailing_pe": 22.822863,
+  "forward_pe": 10.35239,
+  "market_cap": 404037926912.0,
   "total_revenue": 236381995008.0,
-  "yahoo_price_to_sales": 1.8363672,
+  "yahoo_price_to_sales": 1.7092584,
   "error": null,
-  "fetched_at": "2026-12-10T20:34:43+00:00"
+  "fetched_at": "2026-12-18T10:56:21+00:00"
  },
  "PPH.JO": {
   "name": "Pepkor Holdings Ltd",
@@ -1639,37 +1639,37 @@
   "financial_currency": "ZAR",
   "income": [
    {
+    "period_end": "2026-09-30",
+    "rev": 105919000000.0,
+    "gp": null,
+    "ni": null
+   },
+   {
     "period_end": "2025-09-30",
-    "rev": null,
+    "rev": 94696000000.0,
     "gp": 37952000000.0,
     "ni": 5638000000.0
    },
    {
     "period_end": "2024-09-30",
-    "rev": null,
+    "rev": 85136000000.0,
     "gp": 32609000000.0,
     "ni": 2072000000.0
    },
    {
     "period_end": "2023-09-30",
-    "rev": null,
+    "rev": 78960000000.0,
     "gp": 28734000000.0,
     "ni": -1298000000.0
-   },
-   {
-    "period_end": "2022-09-30",
-    "rev": null,
-    "gp": 28683000000.0,
-    "ni": 6114000000.0
    }
   ],
-  "trailing_pe": 11.37037,
-  "forward_pe": 8.941486,
-  "market_cap": 67927687168.0,
+  "trailing_pe": 11.242236,
+  "forward_pe": 9.046833,
+  "market_cap": 66682454016.0,
   "total_revenue": 105918996480.0,
-  "yahoo_price_to_sales": 0.6413173,
+  "yahoo_price_to_sales": 0.6295608,
   "error": null,
-  "fetched_at": "2026-12-10T20:34:44+00:00"
+  "fetched_at": "2026-12-18T10:56:22+00:00"
  },
  "GOOG": {
   "name": "Alphabet Inc.",
@@ -1678,36 +1678,36 @@
   "income": [
    {
     "period_end": "2025-12-31",
-    "rev": null,
+    "rev": 402836000000.0,
     "gp": 240301000000.0,
     "ni": 132170000000.0
    },
    {
     "period_end": "2024-12-31",
-    "rev": null,
+    "rev": 350018000000.0,
     "gp": 203712000000.0,
     "ni": 100118000000.0
    },
    {
     "period_end": "2023-12-31",
-    "rev": null,
+    "rev": 307394000000.0,
     "gp": 174062000000.0,
     "ni": 73795000000.0
    },
    {
     "period_end": "2022-12-31",
-    "rev": null,
+    "rev": 282836000000.0,
     "gp": 156633000000.0,
     "ni": 59972000000.0
    }
   ],
-  "trailing_pe": 14.180254,
-  "forward_pe": 17.385714,
-  "market_cap": 3293132095488.0,
+  "trailing_pe": 14.375458,
+  "forward_pe": 17.867632,
+  "market_cap": 3384415354880.0,
   "total_revenue": 471097999360.0,
-  "yahoo_price_to_sales": 6.990203,
+  "yahoo_price_to_sales": 7.1841006,
   "error": null,
-  "fetched_at": "2026-12-10T20:34:44+00:00"
+  "fetched_at": "2026-12-18T10:56:22+00:00"
  },
  "MSFT": {
   "name": "Microsoft Corporation",
@@ -1716,36 +1716,36 @@
   "income": [
    {
     "period_end": "2026-06-30",
-    "rev": null,
+    "rev": 331839000000.0,
     "gp": 225465000000.0,
     "ni": 133749000000.0
    },
    {
     "period_end": "2025-06-30",
-    "rev": null,
+    "rev": 281724000000.0,
     "gp": 193893000000.0,
     "ni": 101832000000.0
    },
    {
     "period_end": "2024-06-30",
-    "rev": null,
+    "rev": 245122000000.0,
     "gp": 171008000000.0,
     "ni": 88136000000.0
    },
    {
     "period_end": "2023-06-30",
-    "rev": null,
+    "rev": 211915000000.0,
     "gp": 146052000000.0,
     "ni": 72361000000.0
    }
   ],
-  "trailing_pe": 23.071503,
-  "forward_pe": 18.245562,
-  "market_cap": 3282749095936.0,
+  "trailing_pe": 22.922756,
+  "forward_pe": 18.14594,
+  "market_cap": 3261584637952.0,
   "total_revenue": 346444988416.0,
-  "yahoo_price_to_sales": 9.475528,
+  "yahoo_price_to_sales": 9.414437,
   "error": null,
-  "fetched_at": "2026-12-10T20:34:44+00:00"
+  "fetched_at": "2026-12-18T10:56:23+00:00"
  },
  "MSCI": {
   "name": "MSCI Inc.",
