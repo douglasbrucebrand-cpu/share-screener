@@ -1754,36 +1754,36 @@
   "income": [
    {
     "period_end": "2025-12-31",
-    "rev": null,
+    "rev": 3134459000.0,
     "gp": 2584093000.0,
     "ni": 1202305000.0
    },
    {
     "period_end": "2024-12-31",
-    "rev": null,
+    "rev": 2856128000.0,
     "gp": 2341746000.0,
     "ni": 1109128000.0
    },
    {
     "period_end": "2023-12-31",
-    "rev": null,
+    "rev": 2528920000.0,
     "gp": 2082339000.0,
     "ni": 1148592000.0
    },
    {
     "period_end": "2022-12-31",
-    "rev": null,
+    "rev": 2248598000.0,
     "gp": 1844257000.0,
     "ni": 870573000.0
    }
   ],
-  "trailing_pe": 33.58469,
-  "forward_pe": 28.559084,
-  "market_cap": 45792890880.0,
+  "trailing_pe": 33.43832,
+  "forward_pe": 28.420525,
+  "market_cap": 45545500672.0,
   "total_revenue": 3432358912.0,
-  "yahoo_price_to_sales": 13.341521,
+  "yahoo_price_to_sales": 13.269445,
   "error": null,
-  "fetched_at": "2026-12-12T20:24:44+00:00"
+  "fetched_at": "2026-12-22T12:24:36+00:00"
  },
  "STX40.JO": {
   "name": "Satrix 40 Portfolio",
@@ -1796,7 +1796,7 @@
   "total_revenue": null,
   "yahoo_price_to_sales": null,
   "error": null,
-  "fetched_at": "2026-12-12T20:24:44+00:00"
+  "fetched_at": "2026-12-22T12:24:36+00:00"
  },
  "QDVE.DE": {
   "name": "iShsV-S&P 500 Inf.Te.Sec.U.ETFR",
