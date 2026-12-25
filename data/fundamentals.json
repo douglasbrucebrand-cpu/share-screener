@@ -1625,13 +1625,13 @@
     "ni": 19037000000.0
    }
   ],
-  "trailing_pe": 22.822863,
-  "forward_pe": 10.35239,
-  "market_cap": 404037926912.0,
+  "trailing_pe": 23.645163,
+  "forward_pe": 10.614925,
+  "market_cap": 414284283904.0,
   "total_revenue": 236381995008.0,
-  "yahoo_price_to_sales": 1.7092584,
+  "yahoo_price_to_sales": 1.7526051,
   "error": null,
-  "fetched_at": "2026-12-18T10:56:21+00:00"
+  "fetched_at": "2026-12-25T11:56:01+00:00"
  },
  "PPH.JO": {
   "name": "Pepkor Holdings Ltd",
@@ -1663,13 +1663,13 @@
     "ni": -1298000000.0
    }
   ],
-  "trailing_pe": 11.242236,
-  "forward_pe": 9.046833,
-  "market_cap": 66682454016.0,
+  "trailing_pe": 11.943396,
+  "forward_pe": 9.447574,
+  "market_cap": 69961318400.0,
   "total_revenue": 105918996480.0,
-  "yahoo_price_to_sales": 0.6295608,
+  "yahoo_price_to_sales": 0.6605172,
   "error": null,
-  "fetched_at": "2026-12-18T10:56:22+00:00"
+  "fetched_at": "2026-12-25T11:56:02+00:00"
  },
  "GOOG": {
   "name": "Alphabet Inc.",
@@ -1701,13 +1701,13 @@
     "ni": 59972000000.0
    }
   ],
-  "trailing_pe": 14.375458,
-  "forward_pe": 17.867632,
-  "market_cap": 3384415354880.0,
+  "trailing_pe": 14.922602,
+  "forward_pe": 18.781185,
+  "market_cap": 3555424731136.0,
   "total_revenue": 471097999360.0,
-  "yahoo_price_to_sales": 7.1841006,
+  "yahoo_price_to_sales": 7.547102,
   "error": null,
-  "fetched_at": "2026-12-18T10:56:22+00:00"
+  "fetched_at": "2026-12-25T11:56:02+00:00"
  },
  "MSFT": {
   "name": "Microsoft Corporation",
@@ -1739,13 +1739,13 @@
     "ni": 72361000000.0
    }
   ],
-  "trailing_pe": 22.922756,
-  "forward_pe": 18.14594,
-  "market_cap": 3261584637952.0,
+  "trailing_pe": 24.354385,
+  "forward_pe": 19.2601,
+  "market_cap": 3465285206016.0,
   "total_revenue": 346444988416.0,
-  "yahoo_price_to_sales": 9.414437,
+  "yahoo_price_to_sales": 10.002411,
   "error": null,
-  "fetched_at": "2026-12-18T10:56:23+00:00"
+  "fetched_at": "2026-12-25T11:56:02+00:00"
  },
  "MSCI": {
   "name": "MSCI Inc.",
