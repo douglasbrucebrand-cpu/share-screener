@@ -1847,6 +1847,82 @@
   "total_revenue": 38522998784.0,
   "yahoo_price_to_sales": 1.9945374,
   "error": null,
-  "fetched_at": "2026-12-29T12:11:32+00:00"
+  "fetched_at": "2026-12-29T12:12:07+00:00"
+ },
+ "DASH": {
+  "name": "DoorDash, Inc.",
+  "quote_currency_raw": "USD",
+  "financial_currency": "USD",
+  "income": [
+   {
+    "period_end": "2025-12-31",
+    "rev": 13717000000.0,
+    "gp": 6979000000.0,
+    "ni": 935000000.0
+   },
+   {
+    "period_end": "2024-12-31",
+    "rev": 10722000000.0,
+    "gp": 5180000000.0,
+    "ni": 123000000.0
+   },
+   {
+    "period_end": "2023-12-31",
+    "rev": 8635000000.0,
+    "gp": 4046000000.0,
+    "ni": -558000000.0
+   },
+   {
+    "period_end": "2022-12-31",
+    "rev": 6583000000.0,
+    "gp": 2995000000.0,
+    "ni": -1365000000.0
+   }
+  ],
+  "trailing_pe": 72.70539,
+  "forward_pe": 22.975122,
+  "market_cap": 76391858176.0,
+  "total_revenue": 17061000192.0,
+  "yahoo_price_to_sales": 4.477572,
+  "error": null,
+  "fetched_at": "2026-12-29T12:12:07+00:00"
+ },
+ "BN": {
+  "name": "Brookfield Corporation Ltd.",
+  "quote_currency_raw": "USD",
+  "financial_currency": "USD",
+  "income": [
+   {
+    "period_end": "2025-12-31",
+    "rev": 75100000000.0,
+    "gp": 18127000000.0,
+    "ni": 1307000000.0
+   },
+   {
+    "period_end": "2024-12-31",
+    "rev": 86006000000.0,
+    "gp": 18070000000.0,
+    "ni": 641000000.0
+   },
+   {
+    "period_end": "2023-12-31",
+    "rev": 95924000000.0,
+    "gp": 14515000000.0,
+    "ni": 1130000000.0
+   },
+   {
+    "period_end": "2022-12-31",
+    "rev": 92769000000.0,
+    "gp": 14258000000.0,
+    "ni": 2056000000.0
+   }
+  ],
+  "trailing_pe": 42.75,
+  "forward_pe": 12.837838,
+  "market_cap": 95158689792.0,
+  "total_revenue": 83244998656.0,
+  "yahoo_price_to_sales": 1.143116,
+  "error": null,
+  "fetched_at": "2026-12-29T12:12:07+00:00"
  }
 }
