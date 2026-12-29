@@ -1777,13 +1777,13 @@
     "ni": 870573000.0
    }
   ],
-  "trailing_pe": 33.43832,
-  "forward_pe": 28.420525,
-  "market_cap": 45545500672.0,
+  "trailing_pe": 34.240944,
+  "forward_pe": 29.102705,
+  "market_cap": 46638735360.0,
   "total_revenue": 3432358912.0,
-  "yahoo_price_to_sales": 13.269445,
+  "yahoo_price_to_sales": 13.5879545,
   "error": null,
-  "fetched_at": "2026-12-22T12:24:36+00:00"
+  "fetched_at": "2026-12-29T13:18:13+00:00"
  },
  "STX40.JO": {
   "name": "Satrix 40 Portfolio",
@@ -1796,7 +1796,7 @@
   "total_revenue": null,
   "yahoo_price_to_sales": null,
   "error": null,
-  "fetched_at": "2026-12-22T12:24:36+00:00"
+  "fetched_at": "2026-12-29T13:18:14+00:00"
  },
  "QDVE.DE": {
   "name": "iShsV-S&P 500 Inf.Te.Sec.U.ETFR",
