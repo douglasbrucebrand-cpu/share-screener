@@ -29,13 +29,13 @@
     "ni": 4368000000.0
    }
   ],
-  "trailing_pe": 15.124597,
-  "forward_pe": 8.471084,
-  "market_cap": 3379439861760.0,
+  "trailing_pe": 14.6799135,
+  "forward_pe": 8.21303,
+  "market_cap": 3280079945728.0,
   "total_revenue": 361808003072.0,
-  "yahoo_price_to_sales": 9.340424,
+  "yahoo_price_to_sales": 9.065803,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:38+00:00"
+  "fetched_at": "2026-12-31T12:53:04+00:00"
  },
  "AMD": {
   "name": "Advanced Micro Devices, Inc.",
@@ -67,13 +67,13 @@
     "ni": 1320000000.0
    }
   ],
-  "trailing_pe": 104.192314,
-  "forward_pe": 27.641853,
-  "market_cap": 807043072000.0,
+  "trailing_pe": 101.07906,
+  "forward_pe": 26.81592,
+  "market_cap": 782928773120.0,
   "total_revenue": 45435998208.0,
-  "yahoo_price_to_sales": 17.762196,
+  "yahoo_price_to_sales": 17.231464,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:38+00:00"
+  "fetched_at": "2026-12-31T12:53:04+00:00"
  },
  "INTC": {
   "name": "Intel Corporation",
@@ -106,12 +106,12 @@
    }
   ],
   "trailing_pe": null,
-  "forward_pe": 32.329807,
-  "market_cap": 308269973504.0,
+  "forward_pe": 31.532711,
+  "market_cap": 300669534208.0,
   "total_revenue": 59891998720.0,
-  "yahoo_price_to_sales": 5.1470976,
+  "yahoo_price_to_sales": 5.0201955,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:39+00:00"
+  "fetched_at": "2026-12-31T12:53:05+00:00"
  },
  "QCOM": {
   "name": "QUALCOMM Incorporated",
@@ -143,13 +143,13 @@
     "ni": 7232000000.0
    }
   ],
-  "trailing_pe": 12.928347,
-  "forward_pe": 13.521337,
-  "market_cap": 175683305472.0,
+  "trailing_pe": 12.628347,
+  "forward_pe": 13.141011,
+  "market_cap": 171606605824.0,
   "total_revenue": 43120001024.0,
-  "yahoo_price_to_sales": 4.074288,
+  "yahoo_price_to_sales": 3.979745,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:39+00:00"
+  "fetched_at": "2026-12-31T12:53:05+00:00"
  },
  "AVGO": {
   "name": "Broadcom Inc.",
@@ -181,13 +181,13 @@
     "ni": 14082000000.0
    }
   ],
-  "trailing_pe": 42.926956,
-  "forward_pe": 12.972048,
-  "market_cap": 1911916199936.0,
+  "trailing_pe": 42.286785,
+  "forward_pe": 12.778596,
+  "market_cap": 1883403714560.0,
   "total_revenue": 106530996224.0,
-  "yahoo_price_to_sales": 17.94704,
+  "yahoo_price_to_sales": 17.679396,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:39+00:00"
+  "fetched_at": "2026-12-31T12:53:05+00:00"
  },
  "TSM": {
   "name": "Taiwan Semiconductor Manufactur",
@@ -219,13 +219,13 @@
     "ni": 992923400000.0
    }
   ],
-  "trailing_pe": 22.673363,
-  "forward_pe": 14.935199,
-  "market_cap": 1814487629824.0,
+  "trailing_pe": 22.124434,
+  "forward_pe": 14.573611,
+  "market_cap": 1770558193664.0,
   "total_revenue": 4944817553408.0,
-  "yahoo_price_to_sales": 0.36694732,
+  "yahoo_price_to_sales": 0.3580634,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:39+00:00"
+  "fetched_at": "2026-12-31T12:53:05+00:00"
  },
  "ARM": {
   "name": "Arm Holdings plc",
@@ -257,13 +257,13 @@
     "ni": 524000000.0
    }
   ],
-  "trailing_pe": 215.63219,
-  "forward_pe": 60.627804,
-  "market_cap": 200732000256.0,
+  "trailing_pe": 201.60919,
+  "forward_pe": 56.685055,
+  "market_cap": 187677999104.0,
   "total_revenue": 5464000000.0,
-  "yahoo_price_to_sales": 36.73719,
+  "yahoo_price_to_sales": 34.348095,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:39+00:00"
+  "fetched_at": "2026-12-31T12:53:06+00:00"
  },
  "MRVL": {
   "name": "Marvell Technology, Inc.",
@@ -295,13 +295,13 @@
     "ni": -163500000.0
    }
   ],
-  "trailing_pe": 103.50943,
-  "forward_pe": 18.991703,
-  "market_cap": 148004945920.0,
+  "trailing_pe": 98.725006,
+  "forward_pe": 18.227789,
+  "market_cap": 142051655680.0,
   "total_revenue": 10531000320.0,
-  "yahoo_price_to_sales": 14.054215,
+  "yahoo_price_to_sales": 13.488904,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:40+00:00"
+  "fetched_at": "2026-12-31T12:53:06+00:00"
  },
  "MU": {
   "name": "Micron Technology, Inc.",
@@ -333,13 +333,13 @@
     "ni": -5833000000.0
    }
   ],
-  "trailing_pe": 6.9549885,
-  "forward_pe": 3.747574,
-  "market_cap": 871769047040.0,
+  "trailing_pe": 6.2982135,
+  "forward_pe": 3.3636773,
+  "market_cap": 789446000640.0,
   "total_revenue": 183157997568.0,
-  "yahoo_price_to_sales": 4.759656,
+  "yahoo_price_to_sales": 4.310191,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:40+00:00"
+  "fetched_at": "2026-12-31T12:53:06+00:00"
  },
  "WDC": {
   "name": "Western Digital Corporation",
@@ -371,13 +371,13 @@
     "ni": -1684000000.0
    }
   ],
-  "trailing_pe": 12.754836,
-  "forward_pe": 9.135127,
-  "market_cap": 135737098240.0,
+  "trailing_pe": 12.4101305,
+  "forward_pe": 8.888246,
+  "market_cap": 132068737024.0,
   "total_revenue": 14481999872.0,
-  "yahoo_price_to_sales": 9.372814,
+  "yahoo_price_to_sales": 9.11951,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:40+00:00"
+  "fetched_at": "2026-12-31T12:53:06+00:00"
  },
  "STX": {
   "name": "Seagate Technology Holdings PLC",
@@ -409,13 +409,13 @@
     "ni": -529000000.0
    }
   ],
-  "trailing_pe": 31.78343,
-  "forward_pe": 9.369368,
-  "market_cap": 139139284992.0,
+  "trailing_pe": 31.808077,
+  "forward_pe": 9.376634,
+  "market_cap": 139247173632.0,
   "total_revenue": 13799000064.0,
-  "yahoo_price_to_sales": 10.083287,
+  "yahoo_price_to_sales": 10.091106,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:40+00:00"
+  "fetched_at": "2026-12-31T12:53:06+00:00"
  },
  "ASML": {
   "name": "ASML Holding N.V. - New York Re",
@@ -447,13 +447,13 @@
     "ni": 5624200000.0
    }
   ],
-  "trailing_pe": 33.687313,
-  "forward_pe": 21.323528,
-  "market_cap": 526099054592.0,
+  "trailing_pe": 33.653297,
+  "forward_pe": 21.348152,
+  "market_cap": 527124267008.0,
   "total_revenue": 39473500160.0,
-  "yahoo_price_to_sales": 13.327905,
+  "yahoo_price_to_sales": 13.353877,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:41+00:00"
+  "fetched_at": "2026-12-31T12:53:07+00:00"
  },
  "AMAT": {
   "name": "Applied Materials, Inc.",
@@ -485,13 +485,13 @@
     "ni": 6856000000.0
    }
   ],
-  "trailing_pe": 24.111732,
-  "forward_pe": 12.184543,
-  "market_cap": 237806977024.0,
+  "trailing_pe": 23.06894,
+  "forward_pe": 11.741315,
+  "market_cap": 229156454400.0,
   "total_revenue": 34446000128.0,
-  "yahoo_price_to_sales": 6.903762,
+  "yahoo_price_to_sales": 6.652629,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:41+00:00"
+  "fetched_at": "2026-12-31T12:53:07+00:00"
  },
  "LRCX": {
   "name": "Lam Research Corporation",
@@ -523,13 +523,13 @@
     "ni": 4510931000.0
    }
   ],
-  "trailing_pe": 27.016394,
-  "forward_pe": 14.771357,
-  "market_cap": 226449702912.0,
+  "trailing_pe": 26.205662,
+  "forward_pe": 14.328086,
+  "market_cap": 219654209536.0,
   "total_revenue": 26127935488.0,
-  "yahoo_price_to_sales": 8.666957,
+  "yahoo_price_to_sales": 8.406872,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:41+00:00"
+  "fetched_at": "2026-12-31T12:53:07+00:00"
  },
  "KLAC": {
   "name": "KLA Corporation",
@@ -561,13 +561,13 @@
     "ni": 3387277000.0
    }
   ],
-  "trailing_pe": 34.880894,
-  "forward_pe": 19.942799,
-  "market_cap": 183157440512.0,
+  "trailing_pe": 34.066994,
+  "forward_pe": 19.47746,
+  "market_cap": 178883706880.0,
   "total_revenue": 14505794560.0,
-  "yahoo_price_to_sales": 12.626502,
+  "yahoo_price_to_sales": 12.33188,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:41+00:00"
+  "fetched_at": "2026-12-31T12:53:07+00:00"
  },
  "TER": {
   "name": "Teradyne, Inc.",
@@ -599,13 +599,13 @@
     "ni": 715501000.0
    }
   ],
-  "trailing_pe": 26.02184,
-  "forward_pe": 18.806139,
-  "market_cap": 35345084416.0,
+  "trailing_pe": 24.963219,
+  "forward_pe": 17.858875,
+  "market_cap": 33907173376.0,
   "total_revenue": 5000771072.0,
-  "yahoo_price_to_sales": 7.067927,
+  "yahoo_price_to_sales": 6.780389,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:42+00:00"
+  "fetched_at": "2026-12-31T12:53:08+00:00"
  },
  "GFS": {
   "name": "GlobalFoundries Inc.",
@@ -637,13 +637,13 @@
     "ni": 1448000000.0
    }
   ],
-  "trailing_pe": 108.68572,
-  "forward_pe": 14.686125,
-  "market_cap": 21205352448.0,
+  "trailing_pe": 108.571434,
+  "forward_pe": 14.670682,
+  "market_cap": 21183053824.0,
   "total_revenue": 7149000192.0,
-  "yahoo_price_to_sales": 2.9661984,
+  "yahoo_price_to_sales": 2.9630792,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:42+00:00"
+  "fetched_at": "2026-12-31T12:53:08+00:00"
  },
  "UMC": {
   "name": "United Microelectronics Corpora",
@@ -675,13 +675,13 @@
     "ni": 89478805000.0
    }
   ],
-  "trailing_pe": 12.0,
-  "forward_pe": 14.272534,
-  "market_cap": 32269647872.0,
+  "trailing_pe": 11.570093,
+  "forward_pe": 13.761213,
+  "market_cap": 31113570304.0,
   "total_revenue": 265819226112.0,
-  "yahoo_price_to_sales": 0.12139697,
+  "yahoo_price_to_sales": 0.117047854,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:42+00:00"
+  "fetched_at": "2026-12-31T12:53:08+00:00"
  },
  "TXN": {
   "name": "Texas Instruments Incorporated",
@@ -713,13 +713,13 @@
     "ni": 8749000000.0
    }
   ],
-  "trailing_pe": 38.093388,
-  "forward_pe": 24.947378,
-  "market_cap": 268374343680.0,
+  "trailing_pe": 37.234756,
+  "forward_pe": 24.495653,
+  "market_cap": 262325174272.0,
   "total_revenue": 20765999104.0,
-  "yahoo_price_to_sales": 12.9237385,
+  "yahoo_price_to_sales": 12.632437,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:42+00:00"
+  "fetched_at": "2026-12-31T12:53:08+00:00"
  },
  "ADI": {
   "name": "Analog Devices, Inc.",
@@ -751,13 +751,13 @@
     "ni": 3314579000.0
    }
   ],
-  "trailing_pe": 35.51616,
-  "forward_pe": 18.318924,
-  "market_cap": 175028125696.0,
+  "trailing_pe": 34.726738,
+  "forward_pe": 17.911747,
+  "market_cap": 171137744896.0,
   "total_revenue": 15179046912.0,
-  "yahoo_price_to_sales": 11.530904,
+  "yahoo_price_to_sales": 11.274604,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:42+00:00"
+  "fetched_at": "2026-12-31T12:53:09+00:00"
  },
  "ON": {
   "name": "ON Semiconductor Corporation",
@@ -789,13 +789,13 @@
     "ni": 1902200000.0
    }
   ],
-  "trailing_pe": 42.26829,
-  "forward_pe": 14.651458,
-  "market_cap": 26985199616.0,
+  "trailing_pe": 40.560974,
+  "forward_pe": 14.059649,
+  "market_cap": 25895202816.0,
   "total_revenue": 6369200128.0,
-  "yahoo_price_to_sales": 4.236827,
+  "yahoo_price_to_sales": 4.0656915,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:43+00:00"
+  "fetched_at": "2026-12-31T12:53:09+00:00"
  },
  "MCHP": {
   "name": "Microchip Technology Incorporat",
@@ -827,13 +827,13 @@
     "ni": 2237700000.0
    }
   ],
-  "trailing_pe": 50.2594,
-  "forward_pe": 14.996411,
-  "market_cap": 36378628096.0,
+  "trailing_pe": 49.54887,
+  "forward_pe": 14.799012,
+  "market_cap": 35864338432.0,
   "total_revenue": 5603400192.0,
-  "yahoo_price_to_sales": 6.492242,
+  "yahoo_price_to_sales": 6.40046,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:43+00:00"
+  "fetched_at": "2026-12-31T12:53:09+00:00"
  },
  "NXPI": {
   "name": "NXP Semiconductors N.V.",
@@ -865,13 +865,13 @@
     "ni": 2787000000.0
    }
   ],
-  "trailing_pe": 21.222658,
-  "forward_pe": 14.6949215,
-  "market_cap": 67988770816.0,
+  "trailing_pe": 20.952005,
+  "forward_pe": 14.526749,
+  "market_cap": 67121709056.0,
   "total_revenue": 13797999616.0,
-  "yahoo_price_to_sales": 4.927437,
+  "yahoo_price_to_sales": 4.8645973,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:43+00:00"
+  "fetched_at": "2026-12-31T12:53:09+00:00"
  },
  "MPWR": {
   "name": "Monolithic Power Systems, Inc.",
@@ -903,13 +903,13 @@
     "ni": 437672000.0
    }
   ],
-  "trailing_pe": 79.474785,
-  "forward_pe": 31.075483,
-  "market_cap": 70695067648.0,
+  "trailing_pe": 77.08224,
+  "forward_pe": 30.139973,
+  "market_cap": 68566831104.0,
   "total_revenue": 3738391040.0,
-  "yahoo_price_to_sales": 18.91056,
+  "yahoo_price_to_sales": 18.341269,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:43+00:00"
+  "fetched_at": "2026-12-31T12:53:09+00:00"
  },
  "IONQ": {
   "name": "IonQ, Inc.",
@@ -941,13 +941,13 @@
     "ni": -48511000.0
    }
   ],
-  "trailing_pe": 17.243093,
-  "forward_pe": -21.662329,
-  "market_cap": 14446542848.0,
+  "trailing_pe": 19.606936,
+  "forward_pe": -23.543293,
+  "market_cap": 15700953088.0,
   "total_revenue": 380439008.0,
-  "yahoo_price_to_sales": 37.973347,
+  "yahoo_price_to_sales": 41.27062,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:44+00:00"
+  "fetched_at": "2026-12-31T12:53:10+00:00"
  },
  "RGTI": {
   "name": "Rigetti Computing, Inc.",
@@ -980,12 +980,12 @@
    }
   ],
   "trailing_pe": null,
-  "forward_pe": -48.6758,
-  "market_cap": 3654066688.0,
+  "forward_pe": -47.80822,
+  "market_cap": 3588938240.0,
   "total_revenue": 12817000.0,
-  "yahoo_price_to_sales": 285.0953,
+  "yahoo_price_to_sales": 280.01392,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:44+00:00"
+  "fetched_at": "2026-12-31T12:53:10+00:00"
  },
  "QBTS": {
   "name": "D-Wave Quantum Inc.",
@@ -1018,12 +1018,12 @@
    }
   ],
   "trailing_pe": null,
-  "forward_pe": -22.92194,
-  "market_cap": 3407265024.0,
+  "forward_pe": -22.525633,
+  "market_cap": 3348355328.0,
   "total_revenue": 13199000.0,
-  "yahoo_price_to_sales": 258.1457,
+  "yahoo_price_to_sales": 253.6825,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:44+00:00"
+  "fetched_at": "2026-12-31T12:53:10+00:00"
  },
  "QUBT": {
   "name": "Quantum Computing Inc.",
@@ -1056,12 +1056,12 @@
    }
   ],
   "trailing_pe": null,
-  "forward_pe": -17.950891,
-  "market_cap": 1249259392.0,
+  "forward_pe": -17.282421,
+  "market_cap": 1202738432.0,
   "total_revenue": 18940000.0,
-  "yahoo_price_to_sales": 65.958786,
+  "yahoo_price_to_sales": 63.502556,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:44+00:00"
+  "fetched_at": "2026-12-31T12:53:10+00:00"
  },
  "IBM": {
   "name": "International Business Machines",
@@ -1093,13 +1093,13 @@
     "ni": 1640000000.0
    }
   ],
-  "trailing_pe": 23.89761,
-  "forward_pe": 21.124067,
-  "market_cap": 264709423104.0,
+  "trailing_pe": 24.367746,
+  "forward_pe": 21.53964,
+  "market_cap": 269917061120.0,
   "total_revenue": 69868003328.0,
-  "yahoo_price_to_sales": 3.7887075,
+  "yahoo_price_to_sales": 3.8632429,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:44+00:00"
+  "fetched_at": "2026-12-31T12:53:11+00:00"
  },
  "VST": {
   "name": "Vistra Corp.",
@@ -1131,13 +1131,13 @@
     "ni": -1227000000.0
    }
   ],
-  "trailing_pe": 19.98919,
-  "forward_pe": 15.0410795,
-  "market_cap": 50203262976.0,
+  "trailing_pe": 19.254053,
+  "forward_pe": 14.487919,
+  "market_cap": 48356954112.0,
   "total_revenue": 20587999232.0,
-  "yahoo_price_to_sales": 2.4384723,
+  "yahoo_price_to_sales": 2.3487933,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:45+00:00"
+  "fetched_at": "2026-12-31T12:53:11+00:00"
  },
  "CEG": {
   "name": "Constellation Energy Corporatio",
@@ -1169,13 +1169,13 @@
     "ni": -160000000.0
    }
   ],
-  "trailing_pe": 22.64148,
-  "forward_pe": 21.047173,
-  "market_cap": 99034054656.0,
+  "trailing_pe": 21.783762,
+  "forward_pe": 20.249851,
+  "market_cap": 95282388992.0,
   "total_revenue": 34250000384.0,
-  "yahoo_price_to_sales": 2.8915052,
+  "yahoo_price_to_sales": 2.7819676,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:45+00:00"
+  "fetched_at": "2026-12-31T12:53:11+00:00"
  },
  "OKLO": {
   "name": "Oklo Inc.",
@@ -1208,12 +1208,12 @@
    }
   ],
   "trailing_pe": null,
-  "forward_pe": -18.020872,
-  "market_cap": 3999531008.0,
+  "forward_pe": -16.470768,
+  "market_cap": 3798382848.0,
   "total_revenue": 3071000.0,
-  "yahoo_price_to_sales": 1302.3546,
+  "yahoo_price_to_sales": 1236.8553,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:45+00:00"
+  "fetched_at": "2026-12-31T12:53:11+00:00"
  },
  "SMR": {
   "name": "NuScale Power Corporation",
@@ -1246,12 +1246,12 @@
    }
   ],
   "trailing_pe": null,
-  "forward_pe": -3.8743412,
-  "market_cap": 1174225024.0,
+  "forward_pe": -3.9834511,
+  "market_cap": 1170119424.0,
   "total_revenue": 2729000.0,
-  "yahoo_price_to_sales": 430.27667,
+  "yahoo_price_to_sales": 428.77225,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:45+00:00"
+  "fetched_at": "2026-12-31T12:53:11+00:00"
  },
  "TLN": {
   "name": "Talen Energy Corporation",
@@ -1275,21 +1275,15 @@
     "rev": 3089000000.0,
     "gp": 770000000.0,
     "ni": -1289000000.0
-   },
-   {
-    "period_end": "2021-12-31",
-    "rev": 928000000.0,
-    "gp": 241000000.0,
-    "ni": -989000000.0
    }
   ],
   "trailing_pe": null,
-  "forward_pe": 13.596644,
-  "market_cap": 19035314176.0,
+  "forward_pe": 13.580795,
+  "market_cap": 19013126144.0,
   "total_revenue": 4480999936.0,
-  "yahoo_price_to_sales": 4.248006,
+  "yahoo_price_to_sales": 4.2430544,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:46+00:00"
+  "fetched_at": "2026-12-31T12:53:12+00:00"
  },
  "GEV": {
   "name": "GE Vernova Inc.",
@@ -1321,13 +1315,13 @@
     "ni": -2736000000.0
    }
   ],
-  "trailing_pe": 21.390654,
-  "forward_pe": 30.717731,
-  "market_cap": 215650942976.0,
+  "trailing_pe": 21.187975,
+  "forward_pe": 30.426678,
+  "market_cap": 213607628800.0,
   "total_revenue": 44039999488.0,
-  "yahoo_price_to_sales": 4.896706,
+  "yahoo_price_to_sales": 4.8503094,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:46+00:00"
+  "fetched_at": "2026-12-31T12:53:12+00:00"
  },
  "NPN.JO": {
   "name": "Naspers Ltd -N-",
@@ -1359,13 +1353,13 @@
     "ni": 4331000000.0
    }
   ],
-  "trailing_pe": 8.492207,
-  "forward_pe": 7.91954,
-  "market_cap": 535474470912.0,
+  "trailing_pe": 7.86597,
+  "forward_pe": 7.6209593,
+  "market_cap": 515286138880.0,
   "total_revenue": 13095999488.0,
-  "yahoo_price_to_sales": 40.8884,
+  "yahoo_price_to_sales": 39.346836,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:46+00:00"
+  "fetched_at": "2026-12-31T12:53:12+00:00"
  },
  "PRX.JO": {
   "name": "Prosus N.V.",
@@ -1397,13 +1391,13 @@
     "ni": 10112000000.0
    }
   ],
-  "trailing_pe": 8.578667,
-  "forward_pe": 9.16968,
-  "market_cap": 1370735771648.0,
+  "trailing_pe": 8.428887,
+  "forward_pe": 9.051562,
+  "market_cap": 1346803597312.0,
   "total_revenue": 11829000192.0,
-  "yahoo_price_to_sales": 115.87926,
+  "yahoo_price_to_sales": 113.85608,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:46+00:00"
+  "fetched_at": "2026-12-31T12:53:12+00:00"
  },
  "SBK.JO": {
   "name": "Standard Bank Group Ltd",
@@ -1435,13 +1429,13 @@
     "ni": 35242000000.0
    }
   ],
-  "trailing_pe": 9.257397,
-  "forward_pe": 8.003363,
-  "market_cap": 472195235840.0,
+  "trailing_pe": 9.226853,
+  "forward_pe": 7.9769554,
+  "market_cap": 470637281280.0,
   "total_revenue": 185692995584.0,
-  "yahoo_price_to_sales": 2.5428813,
+  "yahoo_price_to_sales": 2.5344913,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:47+00:00"
+  "fetched_at": "2026-12-31T12:53:12+00:00"
  },
  "FSR.JO": {
   "name": "Firstrand Ltd",
@@ -1473,13 +1467,13 @@
     "ni": 37450000000.0
    }
   ],
-  "trailing_pe": 13.27003,
-  "forward_pe": 8.889436,
-  "market_cap": 497416896512.0,
+  "trailing_pe": 12.865022,
+  "forward_pe": 8.809924,
+  "market_cap": 492967755776.0,
   "total_revenue": 132900003840.0,
-  "yahoo_price_to_sales": 3.7427907,
+  "yahoo_price_to_sales": 3.7093134,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:47+00:00"
+  "fetched_at": "2026-12-31T12:53:13+00:00"
  },
  "CPI.JO": {
   "name": "Capitec Limited",
@@ -1511,13 +1505,13 @@
     "ni": 9151472000.0
    }
   ],
-  "trailing_pe": 28.941637,
-  "forward_pe": 22.471565,
-  "market_cap": 534299508736.0,
+  "trailing_pe": 28.763601,
+  "forward_pe": 22.33333,
+  "market_cap": 531012714496.0,
   "total_revenue": 45069787136.0,
-  "yahoo_price_to_sales": 11.854938,
+  "yahoo_price_to_sales": 11.782011,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:47+00:00"
+  "fetched_at": "2026-12-31T12:53:13+00:00"
  },
  "NED.JO": {
   "name": "Nedbank Group Ltd",
@@ -1549,13 +1543,13 @@
     "ni": 15266000000.0
    }
   ],
-  "trailing_pe": 13.828331,
-  "forward_pe": 6.263475,
-  "market_cap": 131440738304.0,
+  "trailing_pe": 13.993681,
+  "forward_pe": 6.3383694,
+  "market_cap": 133012430848.0,
   "total_revenue": 61503000576.0,
-  "yahoo_price_to_sales": 2.1371436,
+  "yahoo_price_to_sales": 2.1626983,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:47+00:00"
+  "fetched_at": "2026-12-31T12:53:13+00:00"
  },
  "ABG.JO": {
   "name": "Absa Group Limited",
@@ -1587,13 +1581,13 @@
     "ni": 20874000000.0
    }
   ],
-  "trailing_pe": 8.118741,
-  "forward_pe": 6.713315,
-  "market_cap": 187977646080.0,
+  "trailing_pe": 8.106582,
+  "forward_pe": 6.70326,
+  "market_cap": 187696087040.0,
   "total_revenue": 104573001728.0,
-  "yahoo_price_to_sales": 1.7975734,
+  "yahoo_price_to_sales": 1.794881,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:47+00:00"
+  "fetched_at": "2026-12-31T12:53:13+00:00"
  },
  "MTN.JO": {
   "name": "MTN Group Ltd",
@@ -1809,7 +1803,7 @@
   "total_revenue": null,
   "yahoo_price_to_sales": null,
   "error": null,
-  "fetched_at": "2026-12-24T12:07:48+00:00"
+  "fetched_at": "2026-12-31T12:53:14+00:00"
  },
  "MELI": {
   "name": "MercadoLibre, Inc.",
